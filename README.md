@@ -12,7 +12,7 @@ I specialize in building **offline-first systems**, **containerized microservice
 ### Tech Stack
 
 - **Backend & Desktop:** Python (FastAPI, Django), .NET 8 (C#, ASP.NET Core, EF Core 8, WPF MVVM), Go, Hono, PostgreSQL / PostGIS, Supabase, Redis, SQLite
-- **Mobile & Web:** React Native (Expo), Kotlin (Jetpack Compose, GeckoView), Flutter (Dart), TypeScript, Next.js, React (Vite), Astro
+- **Mobile & Web:** React Native (Expo), Kotlin (Jetpack Compose, GeckoView), Flutter (Dart), TypeScript, Next.js, React (Vite), Three.js, Astro
 - **Infrastructure & AI:** Docker, GitHub Actions CI/CD, Vercel, Gemini Vision, PyTorch Geometric
 
 ---
@@ -34,5 +34,5 @@ I specialize in building **offline-first systems**, **containerized microservice
 
 - **Zero Browser** — Privacy-first Firefox/Gecko desktop & Android GeckoView browser with the Zero Shield blocking engine
 - **ChatFlow** — Cross-platform hybrid reel-sharing social app (Next.js 16, Expo, Go recommendation microservice, Supabase)
-- **Football Tactical Whiteboard & Reactive GNN** — 60 FPS Flutter tactical pitch with PyTorch Geometric tracking inference
+- **Football Tactical Whiteboard & Reactive GNN** — 2D/3D web tactical pitch & SAOT VAR offside studio (React, TypeScript, Vite, Three.js, PyTorch Geometric GNN)
 - **Bowen Navigation** — Mobile campus navigation system (Expo, Django REST, PostgreSQL, offline A* routing)
