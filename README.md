@@ -34,5 +34,5 @@ I specialize in building **offline-first systems**, **containerized microservice
 
 - **Zero Browser** — Privacy-first Firefox/Gecko desktop & Android GeckoView browser with the Zero Shield blocking engine
 - **ChatFlow** — Cross-platform hybrid reel-sharing social app (Next.js 16, Expo, Go recommendation microservice, Supabase) · [Live Web](https://chat-flow-self.vercel.app)
-- **Football Tactical Whiteboard & Reactive GNN** — 60 FPS Flutter tactical pitch with PyTorch Geometric tracking inference
+- **Football Tactical Whiteboard & Reactive GNN** — 60 FPS Flutter tactical pitch with PyTorch Geometric tracking inference · [Live Web](https://football-analysis-tau.vercel.app)
 - **Bowen Navigation** — Mobile campus navigation system (Expo, Django REST, PostgreSQL, offline A* routing)
